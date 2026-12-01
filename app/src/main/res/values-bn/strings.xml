@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shikorr</string>
+    <string name="shikorr_logo_content_description">শিকড় লোগো</string>
+    <string name="loading_store_message">শিকড় লোড হচ্ছে…</string>
+    <string name="offline_title">ইন্টারনেট সংযোগ নেই</string>
+    <string name="offline_subtitle">শিকড় ব্রাউজ করতে অনুগ্রহ করে আপনার ওয়াই-ফাই বা মোবাইল ডেটা সংযোগ পরীক্ষা করুন।</string>
+    <string name="page_error_title">পৃষ্ঠা লোড করা যায়নি</string>
+    <string name="page_error_subtitle">shikorr.com-এর সাথে সংযোগ বিচ্ছিন্ন হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।</string>
+    <string name="ssl_error_title">নিরাপদ সংযোগ প্রয়োজন</string>
+    <string name="ssl_error_subtitle">এই পৃষ্ঠার নিরাপত্তা সনদ যাচাই করা যায়নি। আপনার অ্যাকাউন্ট ও পেমেন্ট সুরক্ষিত রাখতে লোডিং বন্ধ করা হয়েছে।</string>
+    <string name="insecure_http_blocked">আপনার নিরাপত্তার জন্য অনিরাপদ HTTP লিংক ব্লক করা হয়েছে।</string>
+    <string name="action_retry">আবার চেষ্টা করুন</string>
+    <string name="action_go_home">হোম পেজে যান</string>
+    <string name="action_share_link">লিংক শেয়ার করুন</string>
+    <string name="action_open_in_browser">ব্রাউজারে খুলুন</string>
+    <string name="action_copy_link">লিংক কপি করুন</string>
+    <string name="link_copied_message">লিংক ক্লিপবোর্ডে কপি করা হয়েছে</string>
+    <string name="download_started_message">ডাউনলোড হচ্ছে: %1$s</string>
+    <string name="download_failed_message">ডাউনলোড শুরু করা যায়নি। ব্রাউজারে খোলা হচ্ছে।</string>
+    <string name="external_app_missing">এই লিংক খোলার জন্য কোনো অ্যাপ পাওয়া যায়নি।</string>
+    <string name="share_chooser_title">শেয়ার করুন</string>
+    <string name="press_back_again_to_exit">অ্যাপ থেকে বের হতে আবার ব্যাক চাপুন</string>
+    <string name="channel_orders_name">অর্ডার ও অ্যাকাউন্ট আপডেট</string>
+    <string name="channel_orders_description">অর্ডার নিশ্চিতকরণ, ডেলিভারি ও রিসেলার আপডেট</string>
+    <string name="channel_promotions_name">অফার ও নতুন পণ্য</string>
+    <string name="channel_promotions_description">শিকড়ের বিশেষ ছাড় ও নতুন পণ্যের বিজ্ঞপ্তি</string>
+</resources>

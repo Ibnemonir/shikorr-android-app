@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shikorr</string>
+    <string name="shikorr_logo_content_description">Shikorr logo</string>
+    <string name="loading_store_message">Loading Shikorr…</string>
+    <string name="offline_title">No internet connection</string>
+    <string name="offline_subtitle">Please check your Wi-Fi or mobile data connection to continue browsing Shikorr.</string>
+    <string name="page_error_title">Unable to load page</string>
+    <string name="page_error_subtitle">Something interrupted the connection to shikorr.com. Please try again.</string>
+    <string name="ssl_error_title">Secure connection required</string>
+    <string name="ssl_error_subtitle">The security certificate for this page could not be verified. Loading was stopped to protect your account and payments.</string>
+    <string name="insecure_http_blocked">Insecure HTTP links are blocked for your security.</string>
+    <string name="action_retry">Try Again</string>
+    <string name="action_go_home">Go to Home</string>
+    <string name="action_share_link">Share link</string>
+    <string name="action_open_in_browser">Open in browser</string>
+    <string name="action_copy_link">Copy link</string>
+    <string name="link_copied_message">Link copied to clipboard</string>
+    <string name="download_started_message">Downloading %1$s</string>
+    <string name="download_failed_message">Unable to start download. Opening in browser instead.</string>
+    <string name="external_app_missing">No app found to open this link.</string>
+    <string name="share_chooser_title">Share via</string>
+    <string name="press_back_again_to_exit">Press back again to exit Shikorr</string>
+    <string name="channel_orders_name">Order &amp; Account Updates</string>
+    <string name="channel_orders_description">Order confirmations, shipping progress, and reseller updates</string>
+    <string name="channel_promotions_name">Offers &amp; New Arrivals</string>
+    <string name="channel_promotions_description">Store announcements and special discounts on Shikorr</string>
+</resources>

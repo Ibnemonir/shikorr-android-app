@@ -1,0 +1,6 @@
+{
+  "name": "Shikorr",
+  "description": "Official Android WebView application for Shikorr.com — preserving customer and reseller shopping, checkout, and account sessions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
