@@ -59,6 +59,7 @@ import com.example.ui.LoadFailureType
 import com.example.ui.theme.ShikorrAmber
 import com.example.ui.theme.ShikorrGreen
 import com.example.ui.theme.ShikorrGreenDark
+import com.example.ui.theme.ShikorrLogoBg
 
 @Composable
 fun BrandSplashOverlay(
@@ -88,21 +89,19 @@ fun BrandSplashOverlay(
                 modifier = Modifier.padding(24.dp),
             ) {
                 Surface(
-                    shape = RoundedCornerShape(28.dp),
-                    color = Color.White,
-                    shadowElevation = 6.dp,
-                    modifier = Modifier.size(116.dp),
+                    shape = androidx.compose.foundation.shape.CircleShape,
+                    color = ShikorrLogoBg,
+                    shadowElevation = 8.dp,
+                    modifier = Modifier.size(144.dp),
                 ) {
-                    Box(contentAlignment = Alignment.Center, modifier = Modifier.padding(10.dp)) {
-                        Image(
-                            painter = painterResource(id = R.drawable.img_shikorr_logo),
-                            contentDescription = stringResource(R.string.shikorr_logo_content_description),
-                            contentScale = ContentScale.Crop,
-                            modifier = Modifier
-                                .fillMaxSize()
-                                .clip(RoundedCornerShape(20.dp)),
-                        )
-                    }
+                    Image(
+                        painter = painterResource(id = R.drawable.img_shikorr_logo),
+                        contentDescription = stringResource(R.string.shikorr_logo_content_description),
+                        contentScale = ContentScale.Crop,
+                        modifier = Modifier
+                            .fillMaxSize()
+                            .clip(androidx.compose.foundation.shape.CircleShape),
+                    )
                 }
                 Spacer(modifier = Modifier.height(20.dp))
                 Text(

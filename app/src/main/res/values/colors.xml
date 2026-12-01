@@ -2,6 +2,7 @@
 <resources>
     <color name="shikorr_brand_green">#FF1B7A2B</color>
     <color name="shikorr_brand_amber">#FFF5941E</color>
+    <color name="shikorr_logo_bg">#FFF7F6F2</color>
     <color name="shikorr_brand_dark">#FF161E29</color>
     <color name="shikorr_surface_light">#FFFFFFFF</color>
     <color name="shikorr_surface_dark">#FF0F141C</color>
